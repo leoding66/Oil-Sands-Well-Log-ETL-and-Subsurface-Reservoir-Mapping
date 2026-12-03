@@ -1,4 +1,4 @@
-# Alberta Oil Sands Well Log QA & Subsurface Lithology Mapper
+# Alberta Oil Sands Well Log ETL & Subsurface Spatial Analysis
 
 Open-source geoscience pipeline for automated `.LAS` well log quality assurance, normalized PostgreSQL storage, leak-free `GroupKFold` lithology classification, Excel QA exception reporting, and GeoPandas subsurface net-pay mapping across the Athabasca Oil Sands Area (McMurray Formation & Wabiskaw Member).
 
